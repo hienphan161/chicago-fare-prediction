@@ -1,0 +1,200 @@
+{
+  "experiment_info": {
+    "timestamp": "2025-12-30T10:49:25.495636",
+    "total_models_trained": 12,
+    "models_directory": "models",
+    "checkpoints_directory": "models/checkpoints",
+    "best_model_directory": "models/best_model"
+  },
+  "best_model": {
+    "name": "Gradient Boosting",
+    "file_path": "models/best_model/best_model.pkl",
+    "scaler_path": "models/best_model/scaler.pkl",
+    "metrics": {
+      "rmse": 2.1784919084539065,
+      "mae": 0.9696420523039442,
+      "r2": 0.9989127472772295,
+      "mape": 6.610384750985139,
+      "median_ae": 0.5543376784913807,
+      "explained_variance": 0.9989127472772295,
+      "mean_residual": -0.001476938412663651,
+      "std_residual": 2.1784914077985413,
+      "rmse_normalized": 0.10064422754841706,
+      "mae_normalized": 0.044796528724245714
+    },
+    "use_scaling": false,
+    "model_type": "GradientBoostingRegressor"
+  },
+  "all_models_summary": {
+    "Linear Regression": {
+      "checkpoint_file": "linear_regression.pkl",
+      "metadata_file": "linear_regression_metadata.json",
+      "val_r2": 0.9731987170692236,
+      "val_rmse": 10.816045136044998,
+      "val_mae": 3.988330634612915,
+      "val_mape": 36.709286594813264,
+      "use_scaling": true
+    },
+    "Ridge Regression": {
+      "checkpoint_file": "ridge_regression.pkl",
+      "metadata_file": "ridge_regression_metadata.json",
+      "val_r2": 0.9736679385974647,
+      "val_rmse": 10.720946499867896,
+      "val_mae": 3.9500241317136093,
+      "val_mape": 36.58034823038896,
+      "use_scaling": true
+    },
+    "Lasso Regression": {
+      "checkpoint_file": "lasso_regression.pkl",
+      "metadata_file": "lasso_regression_metadata.json",
+      "val_r2": 0.9766326600244596,
+      "val_rmse": 10.099394523234329,
+      "val_mae": 3.331815085543113,
+      "val_mape": 27.912597239805155,
+      "use_scaling": true
+    },
+    "Elastic Net": {
+      "checkpoint_file": "elastic_net.pkl",
+      "metadata_file": "elastic_net_metadata.json",
+      "val_r2": 0.9825841298795368,
+      "val_rmse": 8.718931945649565,
+      "val_mae": 3.2232716488530437,
+      "val_mape": 27.774074400159414,
+      "use_scaling": true
+    },
+    "Decision Tree": {
+      "checkpoint_file": "decision_tree.pkl",
+      "metadata_file": "decision_tree_metadata.json",
+      "val_r2": 0.9957346874303198,
+      "val_rmse": 4.314854250731664,
+      "val_mae": 0.26437933306594863,
+      "val_mape": 1.0117538062609914,
+      "use_scaling": false
+    },
+    "Random Forest": {
+      "checkpoint_file": "random_forest.pkl",
+      "metadata_file": "random_forest_metadata.json",
+      "val_r2": 0.9612303705694805,
+      "val_rmse": 13.00877865421477,
+      "val_mae": 0.23384760213143893,
+      "val_mape": 0.6361496198049541,
+      "use_scaling": false
+    },
+    "Extra Trees": {
+      "checkpoint_file": "extra_trees.pkl",
+      "metadata_file": "extra_trees_metadata.json",
+      "val_r2": 0.9787971517908166,
+      "val_rmse": 9.62028196927596,
+      "val_mae": 0.5718830056419244,
+      "val_mape": 2.8341537927648495,
+      "use_scaling": false
+    },
+    "Gradient Boosting": {
+      "checkpoint_file": "gradient_boosting.pkl",
+      "metadata_file": "gradient_boosting_metadata.json",
+      "val_r2": 0.9989127472772295,
+      "val_rmse": 2.1784919084539065,
+      "val_mae": 0.9696420523039442,
+      "val_mape": 6.610384750985139,
+      "use_scaling": false
+    },
+    "AdaBoost": {
+      "checkpoint_file": "adaboost.pkl",
+      "metadata_file": "adaboost_metadata.json",
+      "val_r2": 0.9609817641308278,
+      "val_rmse": 13.050420761753493,
+      "val_mae": 10.676306107862327,
+      "val_mape": 106.93250525020966,
+      "use_scaling": false
+    },
+    "K-Nearest Neighbors": {
+      "checkpoint_file": "k-nearest_neighbors.pkl",
+      "metadata_file": "k-nearest_neighbors_metadata.json",
+      "val_r2": 0.8914132470366826,
+      "val_rmse": 21.771037335936864,
+      "val_mae": 2.5290448512345622,
+      "val_mape": 13.512741792950592,
+      "use_scaling": true
+    },
+    "Neural Network": {
+      "checkpoint_file": "neural_network.pkl",
+      "metadata_file": "neural_network_metadata.json",
+      "val_r2": 0.9793379426562551,
+      "val_rmse": 9.49680412188089,
+      "val_mae": 2.618429609378605,
+      "val_mape": 21.824021073356022,
+      "use_scaling": true
+    },
+    "XGBoost": {
+      "checkpoint_file": "xgboost.pkl",
+      "metadata_file": "xgboost_metadata.json",
+      "val_r2": 0.8329114292374309,
+      "val_rmse": 27.0062367952787,
+      "val_mae": 1.7651924226654472,
+      "val_mape": 10.732591557299614,
+      "use_scaling": false
+    }
+  },
+  "model_checkpoints": [
+    {
+      "model_name": "Linear Regression",
+      "file_path": "models/checkpoints/linear_regression.pkl",
+      "metadata_path": "models/checkpoints/linear_regression_metadata.json"
+    },
+    {
+      "model_name": "Ridge Regression",
+      "file_path": "models/checkpoints/ridge_regression.pkl",
+      "metadata_path": "models/checkpoints/ridge_regression_metadata.json"
+    },
+    {
+      "model_name": "Lasso Regression",
+      "file_path": "models/checkpoints/lasso_regression.pkl",
+      "metadata_path": "models/checkpoints/lasso_regression_metadata.json"
+    },
+    {
+      "model_name": "Elastic Net",
+      "file_path": "models/checkpoints/elastic_net.pkl",
+      "metadata_path": "models/checkpoints/elastic_net_metadata.json"
+    },
+    {
+      "model_name": "Decision Tree",
+      "file_path": "models/checkpoints/decision_tree.pkl",
+      "metadata_path": "models/checkpoints/decision_tree_metadata.json"
+    },
+    {
+      "model_name": "Random Forest",
+      "file_path": "models/checkpoints/random_forest.pkl",
+      "metadata_path": "models/checkpoints/random_forest_metadata.json"
+    },
+    {
+      "model_name": "Extra Trees",
+      "file_path": "models/checkpoints/extra_trees.pkl",
+      "metadata_path": "models/checkpoints/extra_trees_metadata.json"
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "file_path": "models/checkpoints/gradient_boosting.pkl",
+      "metadata_path": "models/checkpoints/gradient_boosting_metadata.json"
+    },
+    {
+      "model_name": "AdaBoost",
+      "file_path": "models/checkpoints/adaboost.pkl",
+      "metadata_path": "models/checkpoints/adaboost_metadata.json"
+    },
+    {
+      "model_name": "K-Nearest Neighbors",
+      "file_path": "models/checkpoints/k-nearest_neighbors.pkl",
+      "metadata_path": "models/checkpoints/k-nearest_neighbors_metadata.json"
+    },
+    {
+      "model_name": "Neural Network",
+      "file_path": "models/checkpoints/neural_network.pkl",
+      "metadata_path": "models/checkpoints/neural_network_metadata.json"
+    },
+    {
+      "model_name": "XGBoost",
+      "file_path": "models/checkpoints/xgboost.pkl",
+      "metadata_path": "models/checkpoints/xgboost_metadata.json"
+    }
+  ]
+}

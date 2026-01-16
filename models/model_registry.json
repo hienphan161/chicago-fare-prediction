@@ -1,0 +1,240 @@
+{
+  "registry_version": "1.0",
+  "last_updated": "2025-12-30T10:49:25.496689",
+  "production_model": {
+    "name": "Gradient Boosting",
+    "version": "1.0",
+    "path": "models/best_model/best_model.pkl",
+    "scaler_path": "models/best_model/scaler.pkl",
+    "performance": {
+      "rmse": 2.1784919084539065,
+      "mae": 0.9696420523039442,
+      "r2": 0.9989127472772295,
+      "mape": 6.610384750985139,
+      "median_ae": 0.5543376784913807,
+      "explained_variance": 0.9989127472772295,
+      "mean_residual": -0.001476938412663651,
+      "std_residual": 2.1784914077985413,
+      "rmse_normalized": 0.10064422754841706,
+      "mae_normalized": 0.044796528724245714
+    }
+  },
+  "available_models": [
+    {
+      "name": "Linear Regression",
+      "version": "1.0",
+      "path": "models/checkpoints/linear_regression.pkl",
+      "performance": {
+        "rmse": 10.816045136044998,
+        "mae": 3.988330634612915,
+        "r2": 0.9731987170692236,
+        "mape": 36.709286594813264,
+        "median_ae": 2.616956175401498,
+        "explained_variance": 0.9731987170692236,
+        "mean_residual": 0.30396842347431097,
+        "std_residual": 10.81177300827636,
+        "rmse_normalized": 0.499690865787347,
+        "mae_normalized": 0.18425703321211023
+      },
+      "status": "available"
+    },
+    {
+      "name": "Ridge Regression",
+      "version": "1.0",
+      "path": "models/checkpoints/ridge_regression.pkl",
+      "performance": {
+        "rmse": 10.720946499867896,
+        "mae": 3.9500241317136093,
+        "r2": 0.9736679385974647,
+        "mape": 36.58034823038896,
+        "median_ae": 2.5830312480923254,
+        "explained_variance": 0.9736679385974647,
+        "mean_residual": 0.3017092475564965,
+        "std_residual": 10.716700302936935,
+        "rmse_normalized": 0.4952974004080126,
+        "mae_normalized": 0.18248730968023907
+      },
+      "status": "available"
+    },
+    {
+      "name": "Lasso Regression",
+      "version": "1.0",
+      "path": "models/checkpoints/lasso_regression.pkl",
+      "performance": {
+        "rmse": 10.099394523234329,
+        "mae": 3.331815085543113,
+        "r2": 0.9766326600244596,
+        "mape": 27.912597239805155,
+        "median_ae": 1.9416060678416756,
+        "explained_variance": 0.9766326600244596,
+        "mean_residual": 0.3606387998094783,
+        "std_residual": 10.092953452384862,
+        "rmse_normalized": 0.4665822978516421,
+        "mae_normalized": 0.15392664729089342
+      },
+      "status": "available"
+    },
+    {
+      "name": "Elastic Net",
+      "version": "1.0",
+      "path": "models/checkpoints/elastic_net.pkl",
+      "performance": {
+        "rmse": 8.718931945649565,
+        "mae": 3.2232716488530437,
+        "r2": 0.9825841298795368,
+        "mape": 27.774074400159414,
+        "median_ae": 1.851617977512575,
+        "explained_variance": 0.9825841298795368,
+        "mean_residual": 0.3592228699906529,
+        "std_residual": 8.711528752322648,
+        "rmse_normalized": 0.40280625661809033,
+        "mae_normalized": 0.14891204507973554
+      },
+      "status": "available"
+    },
+    {
+      "name": "Decision Tree",
+      "version": "1.0",
+      "path": "models/checkpoints/decision_tree.pkl",
+      "performance": {
+        "rmse": 4.314854250731664,
+        "mae": 0.26437933306594863,
+        "r2": 0.9957346874303198,
+        "mape": 1.0117538062609914,
+        "median_ae": 0.0,
+        "explained_variance": 0.9957346874303198,
+        "mean_residual": -0.00524900208178155,
+        "std_residual": 4.314851058035984,
+        "rmse_normalized": 0.19934210972447164,
+        "mae_normalized": 0.012214070501217594
+      },
+      "status": "available"
+    },
+    {
+      "name": "Random Forest",
+      "version": "1.0",
+      "path": "models/checkpoints/random_forest.pkl",
+      "performance": {
+        "rmse": 13.00877865421477,
+        "mae": 0.23384760213143893,
+        "r2": 0.9612303705694805,
+        "mape": 0.6361496198049541,
+        "median_ae": 0.015000000000000568,
+        "explained_variance": 0.9612303705694805,
+        "mean_residual": -0.10993206898527431,
+        "std_residual": 13.008314149595348,
+        "rmse_normalized": 0.6009930419851656,
+        "mae_normalized": 0.010803533944393448
+      },
+      "status": "available"
+    },
+    {
+      "name": "Extra Trees",
+      "version": "1.0",
+      "path": "models/checkpoints/extra_trees.pkl",
+      "performance": {
+        "rmse": 9.62028196927596,
+        "mae": 0.5718830056419244,
+        "r2": 0.9787971517908166,
+        "mape": 2.8341537927648495,
+        "median_ae": 0.2523033349300885,
+        "explained_variance": 0.9787971517908166,
+        "mean_residual": -0.07291467360880859,
+        "std_residual": 9.620005645463449,
+        "rmse_normalized": 0.4444477594056805,
+        "mae_normalized": 0.026420443944520776
+      },
+      "status": "available"
+    },
+    {
+      "name": "Gradient Boosting",
+      "version": "1.0",
+      "path": "models/checkpoints/gradient_boosting.pkl",
+      "performance": {
+        "rmse": 2.1784919084539065,
+        "mae": 0.9696420523039442,
+        "r2": 0.9989127472772295,
+        "mape": 6.610384750985139,
+        "median_ae": 0.5543376784913807,
+        "explained_variance": 0.9989127472772295,
+        "mean_residual": -0.001476938412663651,
+        "std_residual": 2.1784914077985413,
+        "rmse_normalized": 0.10064422754841706,
+        "mae_normalized": 0.044796528724245714
+      },
+      "status": "production"
+    },
+    {
+      "name": "AdaBoost",
+      "version": "1.0",
+      "path": "models/checkpoints/adaboost.pkl",
+      "performance": {
+        "rmse": 13.050420761753493,
+        "mae": 10.676306107862327,
+        "r2": 0.9609817641308278,
+        "mape": 106.93250525020966,
+        "median_ae": 10.230844271809705,
+        "explained_variance": 0.9609817641308278,
+        "mean_residual": 6.233131577190721,
+        "std_residual": 11.465668441056305,
+        "rmse_normalized": 0.602916867238066,
+        "mae_normalized": 0.4932350573011027
+      },
+      "status": "available"
+    },
+    {
+      "name": "K-Nearest Neighbors",
+      "version": "1.0",
+      "path": "models/checkpoints/k-nearest_neighbors.pkl",
+      "performance": {
+        "rmse": 21.771037335936864,
+        "mae": 2.5290448512345622,
+        "r2": 0.8914132470366826,
+        "mape": 13.512741792950592,
+        "median_ae": 1.0351623583528564,
+        "explained_variance": 0.8914132470366826,
+        "mean_residual": -0.3704245491950569,
+        "std_residual": 21.76788580308411,
+        "rmse_normalized": 1.005800952071553,
+        "mae_normalized": 0.11683943580421585
+      },
+      "status": "available"
+    },
+    {
+      "name": "Neural Network",
+      "version": "1.0",
+      "path": "models/checkpoints/neural_network.pkl",
+      "performance": {
+        "rmse": 9.49680412188089,
+        "mae": 2.618429609378605,
+        "r2": 0.9793379426562551,
+        "mape": 21.824021073356022,
+        "median_ae": 1.7010269598340635,
+        "explained_variance": 0.9793379426562551,
+        "mean_residual": 0.12752382518447083,
+        "std_residual": 9.495947883354466,
+        "rmse_normalized": 0.438743201806824,
+        "mae_normalized": 0.12096892552281381
+      },
+      "status": "available"
+    },
+    {
+      "name": "XGBoost",
+      "version": "1.0",
+      "path": "models/checkpoints/xgboost.pkl",
+      "performance": {
+        "rmse": 27.0062367952787,
+        "mae": 1.7651924226654472,
+        "r2": 0.8329114292374309,
+        "mape": 10.732591557299614,
+        "median_ae": 0.6872768402099609,
+        "explained_variance": 0.8329114292374309,
+        "mean_residual": -0.09108810544169374,
+        "std_residual": 27.006083181381786,
+        "rmse_normalized": 1.247662123831098,
+        "mae_normalized": 0.08155018945173273
+      },
+      "status": "available"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "validation_info": {
+    "timestamp": "2025-12-30T10:50:12.904182",
+    "model_type": "GradientBoostingRegressor",
+    "total_datasets_tested": 2,
+    "target_rmse_threshold": 15.0,
+    "preprocessing_components": {
+      "scaler": "RobustScaler",
+      "feature_selector": "SelectKBest",
+      "target_transformation": "log1p"
+    }
+  },
+  "dataset_results": {
+    "Dataset_2021": {
+      "sample_size": 49899,
+      "metrics": {
+        "rmse": 0.36783186956191827,
+        "mae": 0.17342747897778,
+        "r2": 0.9993944073496803,
+        "mape": 0.973191445529271,
+        "median_ae": 0.09707481191060907,
+        "rmse_percentage": 1.7479661607156578,
+        "target_achieved": "True",
+        "mean_actual": 21.043420509429048,
+        "std_actual": 14.9471728458407,
+        "mean_predicted": 21.036419698439662,
+        "std_predicted": 14.927569863110936,
+        "mean_residual": -0.007000810989380734,
+        "std_residual": 0.3677652415752568,
+        "max_residual": 19.351085093588836,
+        "raw_inference_time": 0.1251671314239502,
+        "inverse_transform_time": 0.00011396408081054688,
+        "total_prediction_time": 0.12528109550476074,
+        "sample_count": 49899,
+        "predictions_per_second": 398296.325546609,
+        "avg_prediction_time_ms": 0.0025106935109874095,
+        "preprocessing_times": {
+          "outlier_removal_time": 0.008075952529907227,
+          "feature_selection_time": 0,
+          "scaling_time": 0.010619878768920898,
+          "target_transform_time": 0.0002200603485107422,
+          "total_preprocessing_time": 0.018967866897583008
+        },
+        "loading_times": {
+          "model_loading_time": 0.1445610523223877,
+          "scaler_loading_time": 0.0002739429473876953,
+          "selector_loading_time": 0.004678964614868164,
+          "total_loading_time": 0.14957785606384277
+        },
+        "metrics_calculation_time": 0.003017902374267578
+      },
+      "performance_assessment": "Excellent",
+      "inference_performance": {
+        "inference_time_sec": 0.1251671314239502,
+        "total_prediction_time_sec": 0.12528109550476074,
+        "throughput_pred_per_sec": 398296.325546609,
+        "avg_prediction_time_ms": 0.0025106935109874095
+      }
+    },
+    "Dataset_2024": {
+      "sample_size": 49892,
+      "metrics": {
+        "rmse": 1.0887870656175755,
+        "mae": 0.28431367124011026,
+        "r2": 0.9954578365590037,
+        "mape": 1.3881923903145665,
+        "median_ae": 0.12111861320814299,
+        "rmse_percentage": 4.774775710639222,
+        "target_achieved": "True",
+        "mean_actual": 22.80289445201635,
+        "std_actual": 16.15517155591751,
+        "mean_predicted": 22.777159618756187,
+        "std_predicted": 16.04199915117901,
+        "mean_residual": -0.02573483326016777,
+        "std_residual": 1.0884828857695479,
+        "max_residual": 48.89276472213244,
+        "raw_inference_time": 0.12458014488220215,
+        "inverse_transform_time": 0.00011706352233886719,
+        "total_prediction_time": 0.12469720840454102,
+        "sample_count": 49892,
+        "predictions_per_second": 400105.18790557876,
+        "avg_prediction_time_ms": 0.0024993427484274232,
+        "preprocessing_times": {
+          "outlier_removal_time": 0.007452964782714844,
+          "feature_selection_time": 0,
+          "scaling_time": 0.01035618782043457,
+          "target_transform_time": 0.00021386146545410156,
+          "total_preprocessing_time": 0.018058061599731445
+        },
+        "loading_times": {
+          "model_loading_time": 0.1445610523223877,
+          "scaler_loading_time": 0.0002739429473876953,
+          "selector_loading_time": 0.004678964614868164,
+          "total_loading_time": 0.14957785606384277
+        },
+        "metrics_calculation_time": 0.0022950172424316406
+      },
+      "performance_assessment": "Excellent",
+      "inference_performance": {
+        "inference_time_sec": 0.12458014488220215,
+        "total_prediction_time_sec": 0.12469720840454102,
+        "throughput_pred_per_sec": 400105.18790557876,
+        "avg_prediction_time_ms": 0.0024993427484274232
+      }
+    }
+  },
+  "overall_performance": {
+    "mean_rmse": 3.26137093567744,
+    "std_rmse": 1.5134047749617823,
+    "min_rmse": 1.7479661607156578,
+    "max_rmse": 4.774775710639222,
+    "mean_r2": 0.997426121954342,
+    "target_achievement_rate": 1.0,
+    "performance_stability": "Medium"
+  },
+  "recommendations": [
+    " Excellent performance across all datasets. Model ready for production."
+  ],
+  "inference_performance": {
+    "mean_inference_time_sec": 0.12487363815307617,
+    "std_inference_time_sec": 0.00029349327087402344,
+    "min_inference_time_sec": 0.12458014488220215,
+    "max_inference_time_sec": 0.1251671314239502,
+    "mean_throughput_pred_per_sec": 399200.7567260939,
+    "min_throughput_pred_per_sec": 398296.325546609,
+    "max_throughput_pred_per_sec": 400105.18790557876,
+    "inference_stability": "High"
+  }
+}

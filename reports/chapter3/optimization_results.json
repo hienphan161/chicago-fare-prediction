@@ -1,0 +1,165 @@
+{
+  "optimization_info": {
+    "timestamp": "2025-12-30T10:49:38.660582",
+    "target_rmse_percentage": 15.0,
+    "baseline_rmse_percentage": 333.3873581365263,
+    "total_models_trained": 7,
+    "optimization_techniques": [
+      "target_transformation_log1p",
+      "aggressive_outlier_removal_0.2%",
+      "feature_selection_rfe",
+      "robust_scaling",
+      "extensive_hyperparameter_tuning",
+      "neural_networks",
+      "ensemble_methods"
+    ]
+  },
+  "best_model": {
+    "name": "GradientBoosting_Ultra",
+    "rmse_percentage": 0.5755135684530702,
+    "target_achieved": "True",
+    "file_path": "models/optimized_best_model/optimized_best_model.pkl",
+    "scaler_path": "models/optimized_best_model/optimized_scaler.pkl",
+    "feature_selector_path": null,
+    "metrics": {
+      "rmse": 0.5755135684530702,
+      "mae": 0.20737324294408196,
+      "r2": 0.9984910820899613,
+      "mape": 1.1373465519772996,
+      "median_ae": 0.10299050970694124,
+      "rmse_percentage": 0.5755135684530702,
+      "target_achieved": "True"
+    },
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 7,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 100,
+      "subsample": 1.0
+    }
+  },
+  "all_models_performance": {
+    "Ridge_Optimized": {
+      "rmse_percentage": 3.9799998998156494,
+      "rmse_dollars": 3.9799998998156494,
+      "r2_score": 0.9278359994006933,
+      "mae": 2.0257343502654357,
+      "target_achieved": "True",
+      "best_params": {
+        "alpha": 0.0001,
+        "solver": "auto"
+      }
+    },
+    "Lasso_Optimized": {
+      "rmse_percentage": 4.007725218847981,
+      "rmse_dollars": 4.007725218847981,
+      "r2_score": 0.9268270854146127,
+      "mae": 2.012037841764255,
+      "target_achieved": "True",
+      "best_params": {
+        "alpha": 0.0001
+      }
+    },
+    "ElasticNet_Optimized": {
+      "rmse_percentage": 4.04245767615515,
+      "rmse_dollars": 4.04245767615515,
+      "r2_score": 0.925553301568067,
+      "mae": 2.016014411697269,
+      "target_achieved": "True",
+      "best_params": {
+        "alpha": 0.001,
+        "l1_ratio": 0.1
+      }
+    },
+    "RandomForest_Ultra": {
+      "rmse_percentage": 1.2278800734060522,
+      "rmse_dollars": 1.2278800734060522,
+      "r2_score": 0.9931314291538758,
+      "mae": 0.3612631700765451,
+      "target_achieved": "True",
+      "best_params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "n_estimators": 500
+      }
+    },
+    "GradientBoosting_Ultra": {
+      "rmse_percentage": 0.5755135684530702,
+      "rmse_dollars": 0.5755135684530702,
+      "r2_score": 0.9984910820899613,
+      "mae": 0.20737324294408196,
+      "target_achieved": "True",
+      "best_params": {
+        "learning_rate": 0.1,
+        "max_depth": 7,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "n_estimators": 100,
+        "subsample": 1.0
+      }
+    },
+    "MLP_Small": {
+      "rmse_percentage": 1.100220201637092,
+      "rmse_dollars": 1.100220201637092,
+      "r2_score": 0.9944854039032871,
+      "mae": 0.5032367945914052,
+      "target_achieved": "True",
+      "best_params": {
+        "activation": "tanh",
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          50,
+          25
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001
+      }
+    },
+    "MLP_Deep": {
+      "rmse_percentage": 0.8339767460102686,
+      "rmse_dollars": 0.8339767460102686,
+      "r2_score": 0.9968314368895766,
+      "mae": 0.27051442680075094,
+      "target_achieved": "True",
+      "best_params": {
+        "activation": "tanh",
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          200,
+          100,
+          50
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001
+      }
+    }
+  },
+  "optimization_log": [
+    {
+      "timestamp": "2025-12-30T10:44:55.324251",
+      "step": "Aggressive Outlier Removal",
+      "details": {
+        "method": "Percentile-based outlier removal",
+        "outlier_fraction": 0.002,
+        "lower_bound": 3.25,
+        "upper_bound": 92.25,
+        "removed_samples": 175,
+        "removed_fraction": 0.002005454837157067,
+        "summary": "Removed 175 outliers (0.201%)"
+      }
+    },
+    {
+      "timestamp": "2025-12-30T10:44:55.356656",
+      "step": "Target Transformation",
+      "details": {
+        "method": "log1p transformation",
+        "original_target_std": 14.989060147261604,
+        "transformed_target_std": 0.7174684591593143,
+        "summary": "Reduced target std from 14.99 to 0.72"
+      }
+    }
+  ]
+}
